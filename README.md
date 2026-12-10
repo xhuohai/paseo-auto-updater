@@ -1,5 +1,11 @@
 # Paseo Auto-Updater
 
+> **Maintenance has moved to [aur-auto-updater](https://github.com/xhuohai/aur-auto-updater).**
+>
+> Package definitions and automated publishing for `paseo-desktop-bin` are maintained in the [new repository](https://github.com/xhuohai/aur-auto-updater/tree/main/packages/paseo-desktop-bin). This repository's workflow is disabled. This repository is retained for historical reference and no longer receives updates. The AUR package name and installation commands are unchanged. Report packaging issues in the [new issue tracker](https://github.com/xhuohai/aur-auto-updater/issues).
+>
+> The remaining documentation describes this repository before migration.
+
 This repository contains the AUR package `paseo-desktop-bin` and automated tooling to keep it updated with the latest releases from the upstream project.
 
 ## Description
